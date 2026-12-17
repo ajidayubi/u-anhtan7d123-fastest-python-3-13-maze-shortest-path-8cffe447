@@ -24,7 +24,8 @@ left off its start lands on a wall and never wraps):
   2 from E, 3 for walls.  The first step into a cell marked by the
   other side closes a shortest path: before that step the two
   visited sets are disjoint, which forces the closing length to be
-  the optimum.
+  the optimum.  This is the route perfect mazes, serpentines and
+  dense walls take, where the A* estimate would mislead.
 """
 
 import sys
